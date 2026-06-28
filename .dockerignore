@@ -1,0 +1,13 @@
+.git
+.env
+node_modules
+.pnpm-store
+dist
+build
+__pycache__
+*.pyc
+.pytest_cache
+.venv
+venv
+coverage
+README.md

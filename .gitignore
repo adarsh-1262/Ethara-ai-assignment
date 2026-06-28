@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+node_modules/
+.pnpm-store/
+dist/
+build/
+.env
+.docker-config/
+.DS_Store
+coverage/
+.vscode/
